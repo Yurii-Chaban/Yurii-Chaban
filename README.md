@@ -11,7 +11,7 @@ Hey there, I'm Yurii Chaban!
   
 ### About Me:
 
-Senior Software Engineer | Angular developer (JavaScript | TypeScript | Angular | Angular Material | RxJS | NgRx | NGXS)
+Senior Software Engineer | Angular · TypeScript · JavaScript | 9+ YoE | FinTech · Digital Banking · Healthcare SaaS · Automotive
 
 ### Languages:
 
@@ -143,7 +143,7 @@ Senior Software Engineer | Angular developer (JavaScript | TypeScript | Angular 
 
 ### Summary:
 
-Senior Software Engineer with 8+ years of hands-on experience building scalable, high-performance web applications using Angular. I bring a deep understanding of modern front-end development and user-centered design.
+Senior Software Engineer with 9+ years of hands-on experience building scalable, high-performance web applications using Angular. I bring a deep understanding of modern front-end development and user-centered design.
 
 I’m passionate about writing clean, maintainable, and testable code that not only meets business objectives but also delivers seamless user experiences. My work consistently reflects strong attention to detail, a commitment to code quality, and a drive to enhance UI performance and usability.
 
